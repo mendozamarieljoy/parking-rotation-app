@@ -527,6 +527,32 @@
             "backup": "Lady"
           }
         }
+      },
+      {
+        "date": "2026-12-22",
+        "assignments": {
+          "27": {
+            "primary": "Nes",
+            "backup": null
+          },
+          "28": {
+            "primary": "Lady",
+            "backup": "Lady"
+          }
+        }
+      },
+      {
+        "date": "2026-12-29",
+        "assignments": {
+          "27": {
+            "primary": "Nes",
+            "backup": null
+          },
+          "28": {
+            "primary": "Marvs",
+            "backup": "Marvs"
+          }
+        }
       }
     ]
   }
