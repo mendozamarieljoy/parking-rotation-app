@@ -579,6 +579,32 @@
             "backup": "Marvs"
           }
         }
+      },
+      {
+        "date": "2026-12-16",
+        "assignments": {
+          "27": {
+            "primary": "Reubs",
+            "backup": "Nes"
+          },
+          "28": {
+            "primary": "Mariel",
+            "backup": "Reubs"
+          }
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "assignments": {
+          "27": {
+            "primary": "Nes",
+            "backup": "Marvs"
+          },
+          "28": {
+            "primary": "Marvs",
+            "backup": "Lady"
+          }
+        }
       }
     ]
   }
