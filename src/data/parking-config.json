@@ -64,16 +64,6 @@
         "text": "#be185d"
       }
     },
-    "Raph": {
-      "showInFilter": true,
-      "unavailableWeekdays": [],
-      "unavailableDates": [],
-      "removeUserAfterDate": "2026-11-14",
-      "colors": {
-        "border": "#f59e0b",
-        "text": "#b45309"
-      }
-    },
     "Lady": {
       "showInFilter": true,
       "unavailableWeekdays": [],
@@ -218,18 +208,6 @@
           "27",
           "28"
         ],
-        "forbiddenPairs": [
-          [
-            "Nes",
-            "Raph"
-          ]
-        ]
-      },
-      {
-        "slots": [
-          "27",
-          "28"
-        ],
         "weekdays": [
           0,
           1,
@@ -240,10 +218,6 @@
         "forbiddenPairs": [
           [
             "Nes",
-            "Marvs"
-          ],
-          [
-            "Raph",
             "Marvs"
           ]
         ]
@@ -341,7 +315,7 @@
             "backup": "Marvs"
           },
           "28": {
-            "primary": "Raph",
+            "primary": null,
             "backup": "Lady"
           }
         }
@@ -350,7 +324,7 @@
         "date": "2026-11-04",
         "assignments": {
           "27": {
-            "primary": "Raph",
+            "primary": null,
             "backup": "Lady"
           },
           "28": {
@@ -402,7 +376,7 @@
         "date": "2026-11-13",
         "assignments": {
           "27": {
-            "primary": "Raph",
+            "primary": null,
             "backup": "Mariel"
           },
           "28": {
@@ -416,7 +390,7 @@
         "assignments": {
           "27": {
             "primary": "Reubs",
-            "backup": "Raph"
+            "backup": null
           },
           "28": {
             "primary": "Mariel",
@@ -472,7 +446,7 @@
           },
           "28": {
             "primary": "Lady",
-            "backup": "Raph"
+            "backup": null
           }
         }
       },
